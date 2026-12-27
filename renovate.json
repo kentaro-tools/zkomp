@@ -1,10 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended",
-    ":disableDependencyDashboard",
-    "customManagers:githubActionsVersions"
-  ],
+  "extends": ["config:recommended", ":disableDependencyDashboard"],
   "minimumReleaseAge": "7 days",
   "packageRules": [
     {

@@ -39,12 +39,16 @@ pub fn build(b: *std.Build) void {
     const package_step = b.step("package", "Copy the example installers to the install prefix");
 
     const definition_tests = b.addTest(.{
+        .name = "zkomp-tests",
         .root_module = b.createModule(.{
             .root_source_file = b.path("src/definition.zig"),
-            .target = b.graph.host,
+            .target = b.standardTargetOptions(.{}),
         }),
     });
     test_step.dependOn(&b.addRunArtifact(definition_tests).step);
+
+    const install_tests = b.addInstallArtifact(definition_tests, .{});
+    b.step("test-bin", "Install the test binary without running it").dependOn(&install_tests.step);
 
     const name = "zkomp Example";
     const message = b.addWriteFiles().add("message.txt", "Hello from zkomp!\n");

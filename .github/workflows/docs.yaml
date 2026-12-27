@@ -21,9 +21,13 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: mlugg/setup-zig@v2.2.1
+      - uses: cachix/install-nix-action@v32.1.1
 
-      - run: zig build docs --summary all
+      - uses: nix-community/cache-nix-action@v7.0.2
+        with:
+          primary-key: nix-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('flake.nix', 'flake.lock') }}
+
+      - run: nix develop --no-update-lock-file -c zig build docs --summary all
 
       - uses: actions/upload-pages-artifact@v5.0.1
         with:
