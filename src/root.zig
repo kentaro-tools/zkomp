@@ -1,7 +1,7 @@
 //! Build MSI, PKG, and DMG installers with Kompou from `build.zig`.
 //!
 //! See `definition` for all installer options and the
-//! [examples](https://github.com/szkkng/zkomp/tree/main/examples) for complete build scripts.
+//! [examples](https://github.com/kentaro-tools/zkomp/tree/main/examples) for complete build scripts.
 
 const std = @import("std");
 const Build = std.Build;

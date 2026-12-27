@@ -18,7 +18,7 @@ Zig build integration for [Kompou](https://github.com/cocotone/kompou).
 Add zkomp as a build dependency.
 
 ```bash
-zig fetch --save git+https://github.com/szkkng/zkomp
+zig fetch --save git+https://github.com/kentaro-tools/zkomp
 ```
 
 zkomp provides `defineProduct` and `addInstaller` for use in `build.zig`.
