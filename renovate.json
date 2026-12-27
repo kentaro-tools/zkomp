@@ -2,6 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended", ":disableDependencyDashboard"],
   "minimumReleaseAge": "7 days",
+  "nix": {
+    "enabled": true,
+    "lockFileMaintenance": {
+      "enabled": true,
+      "timezone": "Asia/Tokyo",
+      "schedule": ["* 10-15 * * 0"]
+    }
+  },
   "packageRules": [
     {
       "matchPackageNames": ["github/gh-actions-lock"],
