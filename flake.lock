@@ -9,14 +9,14 @@
       "locked": {
         "lastModified": 1798170521,
         "narHash": "sha256-vCpk0riPOCWhnV0tx6tR1HBfIsK4ZjvHo25mz7UBfKY=",
-        "owner": "szkkng",
-        "repo": "kompou-flake",
+        "owner": "kentaro-tools",
+        "repo": "kompou-nix",
         "rev": "39e584c9ab4eb4d30f5304f50b7a1edf33cb8e7c",
         "type": "github"
       },
       "original": {
-        "owner": "szkkng",
-        "repo": "kompou-flake",
+        "owner": "kentaro-tools",
+        "repo": "kompou-nix",
         "type": "github"
       }
     },

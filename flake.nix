@@ -6,7 +6,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     kompou = {
-      url = "github:szkkng/kompou-flake";
+      url = "github:kentaro-tools/kompou-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
